@@ -1,0 +1,21 @@
+group,value,rows,median_yield,MAE_model,MAE_last_year
+crop,Big onion,18,12.487,3.17,3.062
+crop,Cowpea,76,1.005,0.15,0.131
+crop,Gingelly,35,0.722,0.103,0.111
+crop,Ginger,39,7.986,1.604,1.741
+crop,Green chilli,100,4.864,1.021,0.759
+crop,Green gram,76,1.0,0.195,0.193
+crop,Groundnut,70,1.622,0.289,0.288
+crop,Kurakkan,72,1.082,0.207,0.23
+crop,Maize,77,2.61,0.746,0.629
+crop,Manioc,100,14.571,2.219,2.195
+crop,Meneri,15,0.857,0.207,0.245
+crop,Mustard,8,0.612,1.319,1.359
+crop,Potato,10,13.25,2.188,2.834
+crop,Red onion,58,8.975,1.683,1.23
+crop,Sorghum,15,1.167,0.709,0.763
+crop,Sweet potato,91,9.854,2.077,2.275
+year,2023,433,3.014,1.194,1.153
+year,2024,427,2.7,0.894,0.856
+change since last year,20% or less,649,2.853,0.566,0.291
+change since last year,over 20%,211,2.909,2.518,3.202

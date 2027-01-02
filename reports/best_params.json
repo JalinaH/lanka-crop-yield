@@ -1,0 +1,22 @@
+{
+  "linear": {},
+  "forest": {},
+  "lightgbm": {
+    "subsample_freq": 1,
+    "subsample": 0.7,
+    "reg_lambda": 1,
+    "objective": "mae",
+    "num_leaves": 15,
+    "n_estimators": 300,
+    "min_child_samples": 20,
+    "learning_rate": 0.02,
+    "colsample_bytree": 0.8
+  },
+  "catboost": {
+    "loss_function": "MAE",
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 8,
+    "iterations": 600,
+    "depth": 5
+  }
+}
